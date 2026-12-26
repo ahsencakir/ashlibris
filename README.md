@@ -18,15 +18,6 @@ En güncel sürümü [Releases](https://github.com/ahsencakir/ashlibris/releases
 ### İlk Çalıştırma (Windows SmartScreen)
 Ashlibris bireysel geliştirici tarafından ücretli kod imzalama sertifikası olmadan paketlendiği için Windows ilk çalıştırmada **SmartScreen** uyarısı gösterebilir. Devam etmek için **Ek bilgi → Yine de çalıştır** adımlarını izleyin.
 
-### SHA-256 Doğrulama (v1.0.0)
-```text
-Ashlibris-Setup.exe:
-c49a50a6034fd07e38cdf18ae13dc26ad79deafef2b02d3c638aa5fc19d6222e
-
-Ashlibris-Windows-Portable.zip:
-cc5404e158b2a45a40a3fbaf10af6c96fbfd3a698d7798057bedf1acf35f1393
-```
-
 ---
 
 ## Öne Çıkan Özellikler
